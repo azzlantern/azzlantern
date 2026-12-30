@@ -21,8 +21,8 @@
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azzlantern&show_icons=true&theme=radical&rank_icon=github&border_radius=10" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azzlantern&layout=compact&theme=radical&border_radius=10" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api?username=azzlantern&show_icons=true&theme=radical&rank_icon=github&border_radius=10" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=azzlantern&layout=compact&theme=radical&border_radius=10" height="175" />
 </div>
 
 <br/>
